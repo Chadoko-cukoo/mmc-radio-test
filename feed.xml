@@ -31,5 +31,20 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>MMC跨境电商早报｜AI正在怎样改变跨境电商运营？（专题第二期）</title>
+      <link>https://chadoko-cukoo.github.io/mmc-radio-test/episodes/MMC_RSS_Broadcast_20261230_Episode02_Yunyang_v2.mp3</link>
+      <description>本期专题关注AI搜索与传统搜索优化的关系、批量生成商品描述的工作流，以及对跨境卖家的实际启发。</description>
+      <pubDate>Tue, 30 Dec 2026 17:35:00 +0800</pubDate>
+      <guid isPermaLink="false">mmc-radio-episode-20261230-02</guid>
+      <enclosure url="https://chadoko-cukoo.github.io/mmc-radio-test/episodes/MMC_RSS_Broadcast_20261230_Episode02_Yunyang_v2.mp3" length="769392" type="audio/mpeg"/>
+      <itunes:author>MMC Radio</itunes:author>
+      <itunes:subtitle>AI搜索流量、AI商品描述工作流、卖家运营启发</itunes:subtitle>
+      <itunes:summary>本期专题关注AI搜索与传统搜索优化的关系、批量生成商品描述的工作流，以及对跨境卖家的实际启发。（测试节目，尚未公开发布）</itunes:summary>
+      <itunes:duration>128</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
