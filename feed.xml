@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>MMC跨境电商早报</title>
+    <link>https://chadoko-cukoo.github.io/mmc-radio-test/</link>
+    <language>zh-CN</language>
+    <description>每日精选跨境电商平台、国际贸易、物流供应链与AI运营资讯，为跨境电商从业者提供简洁、实用的行业信息。（测试节目，尚未公开发布）</description>
+    <copyright>MMC Radio</copyright>
+    <lastBuildDate>Tue, 30 Dec 2026 14:16:00 +0800</lastBuildDate>
+    <itunes:author>MMC Radio</itunes:author>
+    <itunes:owner>
+      <itunes:name>MMC Radio</itunes:name>
+    </itunes:owner>
+    <itunes:summary>每日精选跨境电商平台、国际贸易、物流供应链与AI运营资讯，为跨境电商从业者提供简洁、实用的行业信息。（测试节目，尚未公开发布）</itunes:summary>
+    <itunes:category text="News">
+      <itunes:category>Business News</itunes:category>
+    </itunes:category>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>MMC跨境电商早报｜2026年12月30日</title>
+      <link>https://chadoko-cukoo.github.io/mmc-radio-test/episodes/MMC_RSS_Broadcast_20261230_Yunyang.mp3</link>
+      <description>本期关注UPS与UniUni包裹追回事件、美国港口收费调查、全球港口拥堵风险，以及AI商品描述工作流。</description>
+      <pubDate>Tue, 30 Dec 2026 14:16:00 +0800</pubDate>
+      <guid isPermaLink="false">mmc-radio-episode-20261230-01</guid>
+      <enclosure url="https://chadoko-cukoo.github.io/mmc-radio-test/episodes/MMC_RSS_Broadcast_20261230_Yunyang.mp3" length="673632" type="audio/mpeg"/>
+      <itunes:author>MMC Radio</itunes:author>
+      <itunes:subtitle>UPS包裹追回、美国港口收费调查、全球港口拥堵风险、AI商品描述工作流</itunes:subtitle>
+      <itunes:summary>本期关注UPS与UniUni包裹追回事件、美国港口收费调查、全球港口拥堵风险，以及AI商品描述工作流。</itunes:summary>
+      <itunes:duration>112</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
