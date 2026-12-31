@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
-    <title>Buyertakes KC</title>
+    <title>KC_Buyertakes</title>
     <link>https://chadoko-cukoo.github.io/mmc-radio-test/</link>
     <language>zh-CN</language>
     <description>每日精选跨境电商平台、国际贸易、物流供应链与AI运营资讯，为跨境电商从业者提供简洁、实用的行业信息。（测试节目，尚未公开发布）</description>
-    <copyright>Buyertakes KC</copyright>
+    <copyright>KC_Buyertakes</copyright>
     <lastBuildDate>Wed, 31 Dec 2026 09:15:00 +0800</lastBuildDate>
-    <itunes:author>Buyertakes KC</itunes:author>
+    <itunes:author>KC_Buyertakes</itunes:author>
     <itunes:owner>
-      <itunes:name>Buyertakes KC</itunes:name>
+      <itunes:name>KC_Buyertakes</itunes:name>
     </itunes:owner>
     <itunes:summary>每日精选跨境电商平台、国际贸易、物流供应链与AI运营资讯，为跨境电商从业者提供简洁、实用的行业信息。（测试节目，尚未公开发布）</itunes:summary>
     <itunes:category text="News">
