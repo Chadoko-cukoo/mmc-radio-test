@@ -6,7 +6,7 @@
     <language>zh-CN</language>
     <description>每日精选跨境电商平台、国际贸易、物流供应链与AI运营资讯，为跨境电商从业者提供简洁、实用的行业信息。（测试节目，尚未公开发布）</description>
     <copyright>KC_Buyertakes</copyright>
-    <lastBuildDate>Wed, 31 Dec 2026 09:15:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 01 Jan 2027 07:31:00 +0800</lastBuildDate>
     <itunes:author>KC_Buyertakes</itunes:author>
     <itunes:owner>
       <itunes:name>KC_Buyertakes</itunes:name>
@@ -89,6 +89,36 @@
       <itunes:summary>KC_Buyertakes 自动发布链路测试节目。验证音频上传、播客RSS更新与发布记录，不含真实新闻内容。</itunes:summary>
       <itunes:duration>24</itunes:duration>
       <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+      <item>
+      <title>KC_Buyertakes跨境电商早报｜2027年1月1日</title>
+      <link>https://chadoko-cukoo.github.io/mmc-radio-test/episodes/KC_Buyertakes_Broadcast_20270101_Episode05_Yunyang.mp3</link>
+      <description>新年第一期：美国劳工部联合雇主最终规则；UniUni清算进展与Gofo救援派送；美国铁路周运量同比+6.1%；C.H. Robinson 2027保险成本；AI收件箱优化三方法。</description>
+      <pubDate>Thu, 01 Jan 2027 07:29:00 +0800</pubDate>
+      <guid isPermaLink="false">mmc-radio-episode-20270101-05</guid>
+      <enclosure url="https://chadoko-cukoo.github.io/mmc-radio-test/episodes/KC_Buyertakes_Broadcast_20270101_Episode05_Yunyang.mp3" length="1423008" type="audio/mpeg"/>
+      <itunes:author>KC_Buyertakes</itunes:author>
+      <itunes:subtitle>新年第一期跨境电商早报</itunes:subtitle>
+      <itunes:summary>2027年1月1日跨境电商早报：劳工部联合雇主新规、UniUni清算与包裹救援、铁路货运数据、C.H. Robinson保险成本与AI邮件营销新趋势。</itunes:summary>
+      <itunes:duration>3:57</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>KC_Buyertakes深度观察｜当尾程快递倒下——UniUni倒闭始末与中国跨境卖家的物流韧性课</title>
+      <link>https://chadoko-cukoo.github.io/mmc-radio-test/episodes/KC_Buyertakes_Broadcast_20270101_Episode06_Yunyang.mp3</link>
+      <description>深度解析北美尾程快递公司UniUni在圣诞前夜倒闭的全过程：1.18亿美元亏损、百万件包裹滞留、法院清算程序与Gofo救援进展，以及中国跨境卖家的物流韧性建设启发。</description>
+      <pubDate>Thu, 01 Jan 2027 07:31:00 +0800</pubDate>
+      <guid isPermaLink="false">mmc-radio-episode-20270101-06</guid>
+      <enclosure url="https://chadoko-cukoo.github.io/mmc-radio-test/episodes/KC_Buyertakes_Broadcast_20270101_Episode06_Yunyang.mp3" length="1939104" type="audio/mpeg"/>
+      <itunes:author>KC_Buyertakes</itunes:author>
+      <itunes:subtitle>UniUni倒闭始末与卖家物流韧性课</itunes:subtitle>
+      <itunes:summary>UniUni——Shein、Temu与速卖通的美国尾程配送商——在圣诞前夜倒下。本期深度观察还原倒闭时间线、清算程序与包裹救援进展，并为中国跨境卖家提炼物流多承运商策略、可视性投资、应急预案与承运商健康度评估四点启发。</itunes:summary>
+      <itunes:duration>5:23</itunes:duration>
+      <itunes:episode>7</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
