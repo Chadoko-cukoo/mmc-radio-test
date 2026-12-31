@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
-    <title>MMC跨境电商早报</title>
+    <title>Buyertakes KC</title>
     <link>https://chadoko-cukoo.github.io/mmc-radio-test/</link>
     <language>zh-CN</language>
     <description>每日精选跨境电商平台、国际贸易、物流供应链与AI运营资讯，为跨境电商从业者提供简洁、实用的行业信息。（测试节目，尚未公开发布）</description>
-    <copyright>MMC Radio</copyright>
+    <copyright>Buyertakes KC</copyright>
     <lastBuildDate>Wed, 31 Dec 2026 09:15:00 +0800</lastBuildDate>
-    <itunes:author>MMC Radio</itunes:author>
+    <itunes:author>Buyertakes KC</itunes:author>
     <itunes:owner>
-      <itunes:name>MMC Radio</itunes:name>
+      <itunes:name>Buyertakes KC</itunes:name>
     </itunes:owner>
     <itunes:summary>每日精选跨境电商平台、国际贸易、物流供应链与AI运营资讯，为跨境电商从业者提供简洁、实用的行业信息。（测试节目，尚未公开发布）</itunes:summary>
     <itunes:category text="News">
@@ -24,7 +24,7 @@
       <pubDate>Tue, 30 Dec 2026 14:16:00 +0800</pubDate>
       <guid isPermaLink="false">mmc-radio-episode-20261230-01</guid>
       <enclosure url="https://chadoko-cukoo.github.io/mmc-radio-test/episodes/MMC_RSS_Broadcast_20261230_Yunyang.mp3" length="673632" type="audio/mpeg"/>
-      <itunes:author>MMC Radio</itunes:author>
+      <itunes:author>Buyertakes KC</itunes:author>
       <itunes:subtitle>UPS包裹追回、美国港口收费调查、全球港口拥堵风险、AI商品描述工作流</itunes:subtitle>
       <itunes:summary>本期关注UPS与UniUni包裹追回事件、美国港口收费调查、全球港口拥堵风险，以及AI商品描述工作流。</itunes:summary>
       <itunes:duration>112</itunes:duration>
@@ -38,7 +38,7 @@
       <pubDate>Tue, 30 Dec 2026 17:35:00 +0800</pubDate>
       <guid isPermaLink="false">mmc-radio-episode-20261230-02</guid>
       <enclosure url="https://chadoko-cukoo.github.io/mmc-radio-test/episodes/MMC_RSS_Broadcast_20261230_Episode02_Yunyang_v2.mp3" length="769392" type="audio/mpeg"/>
-      <itunes:author>MMC Radio</itunes:author>
+      <itunes:author>Buyertakes KC</itunes:author>
       <itunes:subtitle>AI搜索流量、AI商品描述工作流、卖家运营启发</itunes:subtitle>
       <itunes:summary>本期专题关注AI搜索与传统搜索优化的关系、批量生成商品描述的工作流，以及对跨境卖家的实际启发。（测试节目，尚未公开发布）</itunes:summary>
       <itunes:duration>128</itunes:duration>
@@ -53,7 +53,7 @@
       <pubDate>Wed, 31 Dec 2026 09:15:00 +0800</pubDate>
       <guid isPermaLink="false">mmc-radio-episode-20261231-03</guid>
       <enclosure url="https://chadoko-cukoo.github.io/mmc-radio-test/episodes/MMC_RSS_Broadcast_20261231_Episode03_Yunyang.mp3" length="921168" type="audio/mpeg"/>
-      <itunes:author>MMC Radio</itunes:author>
+      <itunes:author>Buyertakes KC</itunes:author>
       <itunes:subtitle>UniUni清算包裹风险、FMC拼箱规则请愿、平台新工具盘点、美国贸易逆差创纪录</itunes:subtitle>
       <itunes:summary>本期关注：UniUni尾程清算波及超百万件包裹、三大拼箱庄家敦促FMC更新NVOCC规则、12月30日平台新工具盘点，以及美国11月贸易逆差创纪录1627亿美元。</itunes:summary>
       <itunes:duration>154</itunes:duration>
@@ -68,7 +68,7 @@
       <pubDate>Wed, 31 Dec 2026 09:15:00 +0800</pubDate>
       <guid isPermaLink="false">mmc-radio-episode-20261231-04</guid>
       <enclosure url="https://chadoko-cukoo.github.io/mmc-radio-test/episodes/MMC_RSS_Broadcast_20261231_Episode04_Yunyang.mp3" length="2123856" type="audio/mpeg"/>
-      <itunes:author>MMC Radio</itunes:author>
+      <itunes:author>Buyertakes KC</itunes:author>
       <itunes:subtitle>2026运价创四年新高的原因、2027过剩预警、卖家锁约与备货窗口</itunes:subtitle>
       <itunes:summary>2026年SCFI运价指数十个月上涨超191%；但行业预测2027年运力过剩、即期运价或跌30%。本期解析一涨一松之间的备货与谈约窗口。</itunes:summary>
       <itunes:duration>354</itunes:duration>
