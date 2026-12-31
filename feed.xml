@@ -76,5 +76,20 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>KC_Buyertakes｜自动发布测试</title>
+      <link>https://chadoko-cukoo.github.io/mmc-radio-test/episodes/KC_Buyertakes_20261231_PublishTest.mp3</link>
+      <description>KC_Buyertakes 自动发布链路测试节目：验证音频上传、播客RSS更新与发布记录。</description>
+      <pubDate>Thu, 31 Dec 2026 15:00:08 +0800</pubDate>
+      <guid isPermaLink="false">kc-buyertakes-20261231-publish-test-01</guid>
+      <enclosure url="https://chadoko-cukoo.github.io/mmc-radio-test/episodes/KC_Buyertakes_20261231_PublishTest.mp3" length="141984" type="audio/mpeg"/>
+      <itunes:author>KC_Buyertakes</itunes:author>
+      <itunes:subtitle>发布链路测试</itunes:subtitle>
+      <itunes:summary>KC_Buyertakes 自动发布链路测试节目。验证音频上传、播客RSS更新与发布记录，不含真实新闻内容。</itunes:summary>
+      <itunes:duration>24</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
