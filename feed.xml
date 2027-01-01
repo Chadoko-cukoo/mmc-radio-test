@@ -6,7 +6,7 @@
     <language>zh-CN</language>
     <description>每日精选跨境电商平台、国际贸易、物流供应链与AI运营资讯，为跨境电商从业者提供简洁、实用的行业信息。（测试节目，尚未公开发布）</description>
     <copyright>KC_Buyertakes</copyright>
-    <lastBuildDate>Thu, 01 Jan 2027 07:31:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:36:00 +0800</lastBuildDate>
     <itunes:author>KC_Buyertakes</itunes:author>
     <itunes:owner>
       <itunes:name>KC_Buyertakes</itunes:name>
@@ -119,6 +119,36 @@
       <itunes:summary>UniUni——Shein、Temu与速卖通的美国尾程配送商——在圣诞前夜倒下。本期深度观察还原倒闭时间线、清算程序与包裹救援进展，并为中国跨境卖家提炼物流多承运商策略、可视性投资、应急预案与承运商健康度评估四点启发。</itunes:summary>
       <itunes:duration>5:23</itunes:duration>
       <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+      <item>
+      <title>KC_Buyertakes跨境电商早报｜2027年1月2日</title>
+      <link>https://chadoko-cukoo.github.io/mmc-radio-test/episodes/KC_Buyertakes_Broadcast_20270102_Episode07_Yunyang.mp3</link>
+      <description>2027新年第一期：全球航运九大变量中的三个卖家必看项——巴拿马运河史上最干旱11月与吃水新规、苏伊士复航或引发运力过剩、IMO碳规则谈判时间表；另含USPS 2026财年包裹占重量64.5%的结构数据，以及美国进口需求悬念。</description>
+      <pubDate>Sat, 02 Jan 2027 07:33:00 +0800</pubDate>
+      <guid isPermaLink="false">mmc-radio-episode-20270102-07</guid>
+      <enclosure url="https://chadoko-cukoo.github.io/mmc-radio-test/episodes/KC_Buyertakes_Broadcast_20270102_Episode07_Yunyang.mp3" length="1175328" type="audio/mpeg"/>
+      <itunes:author>KC_Buyertakes</itunes:author>
+      <itunes:subtitle>新年第一期：2027航运九大变量与USPS结构数据</itunes:subtitle>
+      <itunes:summary>《全球贸易杂志》2027航运展望中与中国跨境卖家最相关的三个变量：巴拿马运河干旱与吃水限制、苏伊士复航引发的运力过剩风险（惠誉提示）、IMO净零框架2027年4月与10月谈判时间表。数据侧：USPS 2026财年包裹业务占重量64.5%、收入41.1%，件均收入上涨约11%。需求侧：美国进口强劲但存提前出货悬念。所有重大事实均经原文核查。</itunes:summary>
+      <itunes:duration>3:16</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>KC_Buyertakes深度观察｜2027年，航运市场的「松」与「紧」——九大变量下的跨境物流账本</title>
+      <link>https://chadoko-cukoo.github.io/mmc-radio-test/episodes/KC_Buyertakes_Broadcast_20270102_Episode08_Yunyang.mp3</link>
+      <description>红海绕行与巴拿马干旱支撑运价的逻辑正在变化：苏伊士复航、新船交付、IMO碳规则、美国进口需求悬念、制裁执法与北极航道九大变量交织。本期基于《全球贸易杂志》已核实事实，给出预算弹性、合同结构、发货节奏三维度应对框架。</description>
+      <pubDate>Sat, 02 Jan 2027 07:36:00 +0800</pubDate>
+      <guid isPermaLink="false">mmc-radio-episode-20270102-08</guid>
+      <enclosure url="https://chadoko-cukoo.github.io/mmc-radio-test/episodes/KC_Buyertakes_Broadcast_20270102_Episode08_Yunyang.mp3" length="1874880" type="audio/mpeg"/>
+      <itunes:author>KC_Buyertakes</itunes:author>
+      <itunes:subtitle>2027航运供需拐点下的卖家应对框架</itunes:subtitle>
+      <itunes:summary>基于《全球贸易杂志》九大变量与USPS结构数据（均已核实），分析2027年航运供需拐点：苏伊士复航与运力过剩风险、黑海与中东安全成本、IMO碳规则时间表、美国进口真实需求悬念。为中国跨境卖家提供三维度应对框架：弹性预算（三档情境测算）、动态合同结构（即期与长约配比）、节奏化发货，并提醒末端配送成本上行趋势。</itunes:summary>
+      <itunes:duration>5:12</itunes:duration>
+      <itunes:episode>9</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
